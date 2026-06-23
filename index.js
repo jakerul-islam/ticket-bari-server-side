@@ -35,7 +35,7 @@ app.use(express.json());
 
 // Root greeting endpoint
 app.get("/", (req, res) => {
-  res.send("Welcome to TicketBari API Server 😊!");
+  res.send("Welcome to TicketBari API Server 😊git remote remove origin!");
 });
 
 const requireAuth = async (req, res, next) => {
