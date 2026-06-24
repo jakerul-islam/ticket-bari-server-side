@@ -22,9 +22,9 @@ const client = new MongoClient(MONGO_URI);
 const db = client.db("ticketbari");
 
 // Establish connection
-client.connect()
-  .then(() => console.log("Connected to MongoDB database: ticketbari"))
-  .catch((err) => console.error("MongoDB connection error:", err));
+// client.connect()
+//   .then(() => console.log("Connected to MongoDB database: ticketbari"))
+//   .catch((err) => console.error("MongoDB connection error:", err));
 
 // Configure standard middlewares
 app.use(cors({
